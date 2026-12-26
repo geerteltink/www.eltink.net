@@ -1,6 +1,6 @@
 {
   "name": "www.eltink.net",
-  "version": "1.0.57",
+  "version": "1.0.58",
   "description": "Site is created with eleventy.",
   "main": "eleventy.config.js",
   "type": "module",
@@ -9,7 +9,7 @@
     "@11ty/eleventy-img": "^7.1.1",
     "@11ty/eleventy-plugin-rss": "^4.0.1",
     "autoprefixer": "^10.7.1",
-    "cssnano": "^10.1.1",
+    "cssnano": "^10.2.0",
     "fast-glob": "^3.3.3",
     "html-minifier-terser": "^7.2.0",
     "markdownlint": "^0.42.2",
